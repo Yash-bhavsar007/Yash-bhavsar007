@@ -48,7 +48,7 @@ I'm passionate about technology, software development and understanding how thin
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 </p>
 
 ### AI, Machine Learning & Computer Vision
@@ -60,7 +60,7 @@ I'm passionate about technology, software development and understanding how thin
 ### Tools & Development Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 </p>
 
 ---
@@ -116,14 +116,17 @@ I'm always open to connecting with fellow developers, learning from others and c
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Yash-bhavsar007">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<a href="https://www.linkedin.com/in/yash-bhavsar-8450b5308/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:bhavsaryash823@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.youtube.com/@Codeley">
+<img src="https://img.shields.io/badge/Youtube-EA4335?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
 
 <br/><br/>
